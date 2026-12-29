@@ -1,0 +1,16 @@
+{
+  "name": "codex-student-privacy-checklist",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local student privacy checklist prototype for CODEX Buildathon 2027",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "4.21.2"
+  }
+}
