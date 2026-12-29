@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Student Privacy Checklist</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='3' fill='%233ec6b0'/></svg>" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="top">
+      <div>
+        <p class="eyebrow">CODEX Buildathon 2027 · Cybersecurity & Digital Safety</p>
+        <h1>Student Privacy Checklist</h1>
+        <p class="lede">A local audit for campus accounts, devices, and shared files. Demo data only.</p>
+      </div>
+      <button id="resetBtn" class="ghost" type="button">Reset demo data</button>
+    </header>
+
+    <main>
+      <section class="scoreboard" id="scoreboard" aria-live="polite"></section>
+
+      <section class="panel">
+        <div class="panel-head">
+          <h2>Checklist</h2>
+          <div class="filters">
+            <label>
+              Category
+              <select id="categoryFilter">
+                <option value="all">All categories</option>
+              </select>
+            </label>
+            <label>
+              Risk
+              <select id="riskFilter">
+                <option value="all">All risks</option>
+                <option value="high">High</option>
+                <option value="medium">Medium</option>
+                <option value="low">Low</option>
+              </select>
+            </label>
+            <label>
+              Status
+              <select id="statusFilter">
+                <option value="all">All items</option>
+                <option value="open">Open</option>
+                <option value="done">Done</option>
+              </select>
+            </label>
+          </div>
+        </div>
+        <div id="itemList" class="item-list"></div>
+      </section>
+
+      <section class="panel">
+        <h2>Add a personal item</h2>
+        <form id="addForm" class="add-form">
+          <label>
+            Title
+            <input id="newTitle" name="title" required maxlength="120" placeholder="Shared lab PC still signed in" />
+          </label>
+          <label>
+            Category
+            <select id="newCategory"></select>
+          </label>
+          <label>
+            Risk
+            <select id="newRisk">
+              <option value="high">High</option>
+              <option value="medium" selected>Medium</option>
+              <option value="low">Low</option>
+            </select>
+          </label>
+          <label class="wide">
+            Why it matters
+            <input id="newWhy" maxlength="180" placeholder="Someone else can open saved files" />
+          </label>
+          <button type="submit">Add item</button>
+        </form>
+        <p id="formStatus" class="status" role="status"></p>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
