@@ -1,0 +1,158 @@
+{
+  "student": {
+    "name": "Asha Mehta",
+    "year": "Year 2, Computer Science",
+    "campus": "Demo City College",
+    "note": "Fictional demo profile. No real student records."
+  },
+  "categories": [
+    "Accounts",
+    "Devices",
+    "Campus apps",
+    "Social",
+    "Location",
+    "Photos"
+  ],
+  "items": [
+    {
+      "id": "acc-2fa",
+      "category": "Accounts",
+      "title": "Turn on two-factor login for campus email",
+      "risk": "high",
+      "why": "A stolen password can open mail, password resets, and scholarship portals.",
+      "how": "In the campus mail security page, add an authenticator app and save backup codes offline.",
+      "done": false,
+      "note": ""
+    },
+    {
+      "id": "acc-reuse",
+      "category": "Accounts",
+      "title": "Stop reusing the email password on the scholarship portal",
+      "risk": "high",
+      "why": "One leaked password then unlocks money and identity documents.",
+      "how": "Set a unique scholarship password and store it in a password manager.",
+      "done": false,
+      "note": ""
+    },
+    {
+      "id": "acc-recovery",
+      "category": "Accounts",
+      "title": "Replace the shared family recovery phone on campus email",
+      "risk": "medium",
+      "why": "Anyone with that phone can reset the account.",
+      "how": "Use a number only you control, or a hardware key if the campus supports it.",
+      "done": true,
+      "note": "Moved recovery to Asha's own number in the demo."
+    },
+    {
+      "id": "dev-encrypt",
+      "category": "Devices",
+      "title": "Turn on full-disk encryption on the study laptop",
+      "risk": "high",
+      "why": "A lost laptop can expose notes, IDs, and saved logins.",
+      "how": "Enable the built-in disk encryption and keep the recovery key offline.",
+      "done": false,
+      "note": ""
+    },
+    {
+      "id": "dev-lock",
+      "category": "Devices",
+      "title": "Hide message previews on the phone lock screen",
+      "risk": "low",
+      "why": "OTP codes and private chats can be read without unlocking the phone.",
+      "how": "In notification settings, show previews only after unlock.",
+      "done": false,
+      "note": ""
+    },
+    {
+      "id": "dev-wifi",
+      "category": "Devices",
+      "title": "Change the hostel Wi-Fi router default password",
+      "risk": "high",
+      "why": "Default admin passwords are public and let others watch or redirect traffic.",
+      "how": "Log in to the router, set a new admin password, and use WPA2 or WPA3.",
+      "done": false,
+      "note": ""
+    },
+    {
+      "id": "camp-dob",
+      "category": "Campus apps",
+      "title": "Hide the full date of birth on the LMS profile",
+      "risk": "medium",
+      "why": "Date of birth plus a student ID is enough for many account-recovery checks.",
+      "how": "Set the LMS profile field to private or year-only if the campus allows it.",
+      "done": false,
+      "note": ""
+    },
+    {
+      "id": "camp-drive",
+      "category": "Campus apps",
+      "title": "Close the old internship Drive folder that is open to anyone with the link",
+      "risk": "high",
+      "why": "Offer letters and ID scans can be forwarded outside the college.",
+      "how": "Change sharing to named people only and remove unused collaborators.",
+      "done": false,
+      "note": ""
+    },
+    {
+      "id": "soc-group",
+      "category": "Social",
+      "title": "Review unknown members in the class WhatsApp group",
+      "risk": "medium",
+      "why": "Phone numbers and class plans become visible to people outside the course.",
+      "how": "Ask the admin to remove unknown numbers and turn on admin-only invites.",
+      "done": true,
+      "note": "Demo admin already removed two unknown numbers."
+    },
+    {
+      "id": "soc-pass",
+      "category": "Social",
+      "title": "Stop the browser from saving passwords without a device lock",
+      "risk": "medium",
+      "why": "A borrowed laptop can open saved campus and social accounts.",
+      "how": "Require the OS password before autofill, or use a locked password manager.",
+      "done": false,
+      "note": ""
+    },
+    {
+      "id": "loc-insta",
+      "category": "Location",
+      "title": "Turn off live location tags on campus photos",
+      "risk": "medium",
+      "why": "Posted locations show daily routes and empty-hostel times.",
+      "how": "Disable location tags before posting and strip GPS from photo files.",
+      "done": false,
+      "note": ""
+    },
+    {
+      "id": "loc-fit",
+      "category": "Location",
+      "title": "Make the fitness app workout map private",
+      "risk": "low",
+      "why": "Public maps can reveal a home or hostel start point.",
+      "how": "Set activity sharing to followers you know, or hide the start of each route.",
+      "done": false,
+      "note": ""
+    },
+    {
+      "id": "pho-id",
+      "category": "Photos",
+      "title": "Remove the student ID card photo from the public gallery",
+      "risk": "high",
+      "why": "A clear ID photo can be reused for impersonation or fake forms.",
+      "how": "Delete the public copy and keep ID scans in a private folder.",
+      "done": false,
+      "note": ""
+    },
+    {
+      "id": "pho-album",
+      "category": "Photos",
+      "title": "Limit the fest photo album to classmates",
+      "risk": "low",
+      "why": "Open albums can be scraped and tagged without consent.",
+      "how": "Share the album with named classmates and turn off public download.",
+      "done": true,
+      "note": "Album is already limited in the demo data."
+    }
+  ]
+}
