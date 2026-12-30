@@ -33,14 +33,19 @@ function fillCategories(categories) {
 function renderScore() {
   const { student, score } = state;
   scoreboard.innerHTML = `
-    <article class="stat">
-      <span class="muted">${student.name} · ${student.year}</span>
-      <strong>${score.percent}% privacy score</strong>
-      <span class="muted">${student.campus}. ${student.note}</span>
+    <article class="stat stat-hero">
+      <div class="score-ring" style="--p: ${score.percent}" aria-hidden="true">
+        <span>${score.percent}%</span>
+      </div>
+      <div>
+        <p class="student-name">${student.name} · ${student.year}</p>
+        <strong class="score-value">${score.percent}% privacy score</strong>
+        <p class="student-note">${student.campus}. ${student.note}</p>
+      </div>
     </article>
-    <article class="stat"><span class="muted">Open items</span><strong>${score.open}</strong></article>
-    <article class="stat"><span class="muted">Open high risk</span><strong>${score.openHigh}</strong></article>
-    <article class="stat"><span class="muted">Completed</span><strong>${score.done}/${score.total}</strong></article>
+    <article class="stat"><span class="stat-label muted">Open items</span><strong>${score.open}</strong></article>
+    <article class="stat"><span class="stat-label muted">Open high risk</span><strong>${score.openHigh}</strong></article>
+    <article class="stat"><span class="stat-label muted">Completed</span><strong>${score.done}/${score.total}</strong></article>
   `;
 }
 
@@ -57,20 +62,23 @@ function visibleItems() {
 function renderItems() {
   const items = visibleItems();
   if (!items.length) {
-    itemList.innerHTML = `<p class="muted">No items match these filters.</p>`;
+    itemList.innerHTML = `<p class="muted empty-state">No items match these filters.</p>`;
     return;
   }
   itemList.innerHTML = items.map((item) => `
-    <article class="item ${item.done ? "done" : ""}" data-id="${item.id}">
+    <article class="item ${item.done ? "done" : ""} risk-${item.risk}" data-id="${item.id}">
       <div class="item-top">
-        <div>
-          <strong>${item.title}</strong>
-          <div class="meta">${item.category}${item.custom ? " · personal item" : ""}</div>
+        <div class="item-title">
+          <span class="check-dot" aria-hidden="true"></span>
+          <div>
+            <strong>${item.title}</strong>
+            <div class="meta">${item.category}${item.custom ? " · personal item" : ""}</div>
+          </div>
         </div>
         <span class="badge ${item.risk}">${item.risk}</span>
       </div>
       <p>${item.why}</p>
-      <p class="muted">${item.how}</p>
+      <p class="muted how-line">${item.how}</p>
       ${item.note ? `<p class="meta">Note: ${item.note}</p>` : ""}
       <div class="actions">
         <button type="button" data-toggle="${item.id}">${item.done ? "Reopen" : "Mark done"}</button>
